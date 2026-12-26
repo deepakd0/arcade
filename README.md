@@ -8,6 +8,10 @@ Browser games by deepakd0. Free to play, no sign-up.
 |---|---|---|---|
 | **Brick Box 12-in-1** | A 1990s-style LCD brick-game handheld with 12 games | [Play on laptop](https://deepakd0.github.io/brick-box/laptop.html) · [Play on phone](https://deepakd0.github.io/brick-box/phone.html) | [GitHub](https://github.com/deepakd0/brick-box) |
 | **Rotor Storm** | Helicopter action arcade game | [Play](https://snowy-leaf-322.higgsfield.gg/) | Private |
+| **Rotor Storm 3D** | Fly an attack helicopter in 3D | [Play](https://rotor-storm-3d.vercel.app/) | Private |
+| **Ghat Riders 3D** | Motorbike racing and fighting on Indian mountain roads | [Play](https://ghat-riders-3d.vercel.app/) | Private |
+| **Mirchi Six** | A quick card game for 2 to 10 players | [Play](https://mirchi-six.vercel.app/) | Private |
+| **Midnight Mohalla** | The Mafia party game for 5 to 16 players | [Play](https://midnight-mohalla.vercel.app/) | Private |
 
 ## Brick Box 12-in-1
 
@@ -25,6 +29,42 @@ Fly, gun, rocket and winch through story missions across a desert warzone, then 
 - **Genre:** Arcade action
 - **Plays on:** Keyboard and mouse, touch, gamepad
 - **Play:** [Play](https://snowy-leaf-322.higgsfield.gg/)
+- **Source:** private
+
+## Rotor Storm 3D
+
+Rescue soldiers, stop convoys and fight enemy helicopters in 16 missions and an endless one. Earn credits and upgrade the helicopter. The classic 2D version is inside.
+
+- **Genre:** 3D action
+- **Plays on:** Phone and tablet (touch), keyboard and mouse, gamepad
+- **Play:** [Play](https://rotor-storm-3d.vercel.app/)
+- **Source:** private
+
+## Ghat Riders 3D
+
+Race six tracks from the Western Ghats to the Himalaya, punch and kick rivals off the road and stay ahead of the police. The classic 2D version is inside.
+
+- **Genre:** 3D racing
+- **Plays on:** Phone and tablet (touch), keyboard
+- **Play:** [Play](https://ghat-riders-3d.vercel.app/)
+- **Source:** private
+
+## Mirchi Six
+
+Play online, around a table with a real deck of cards numbered 1 to 104, or mix both in the same game.
+
+- **Genre:** Card game
+- **Plays on:** Phone, tablet and laptop
+- **Play:** [Play](https://mirchi-six.vercel.app/)
+- **Source:** private
+
+## Midnight Mohalla
+
+Play alone with bots, online with live voice, or in one room with the app as the narrator.
+
+- **Genre:** Party game
+- **Plays on:** Phone, tablet and laptop
+- **Play:** [Play](https://midnight-mohalla.vercel.app/)
 - **Source:** private
 
 

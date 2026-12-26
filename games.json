@@ -23,5 +23,53 @@
     ],
     "source": null,
     "accent": "#3498db"
+  },
+  {
+    "name": "Rotor Storm 3D",
+    "tagline": "Fly an attack helicopter in 3D",
+    "description": "Rescue soldiers, stop convoys and fight enemy helicopters in 16 missions and an endless one. Earn credits and upgrade the helicopter. The classic 2D version is inside.",
+    "genre": "3D action",
+    "platforms": "Phone and tablet (touch), keyboard and mouse, gamepad",
+    "play": [
+      { "label": "Play", "url": "https://rotor-storm-3d.vercel.app/" }
+    ],
+    "source": null,
+    "accent": "#f0883a"
+  },
+  {
+    "name": "Ghat Riders 3D",
+    "tagline": "Motorbike racing and fighting on Indian mountain roads",
+    "description": "Race six tracks from the Western Ghats to the Himalaya, punch and kick rivals off the road and stay ahead of the police. The classic 2D version is inside.",
+    "genre": "3D racing",
+    "platforms": "Phone and tablet (touch), keyboard",
+    "play": [
+      { "label": "Play", "url": "https://ghat-riders-3d.vercel.app/" }
+    ],
+    "source": null,
+    "accent": "#f4c542"
+  },
+  {
+    "name": "Mirchi Six",
+    "tagline": "A quick card game for 2 to 10 players",
+    "description": "Play online, around a table with a real deck of cards numbered 1 to 104, or mix both in the same game.",
+    "genre": "Card game",
+    "platforms": "Phone, tablet and laptop",
+    "play": [
+      { "label": "Play", "url": "https://mirchi-six.vercel.app/" }
+    ],
+    "source": null,
+    "accent": "#d8432e"
+  },
+  {
+    "name": "Midnight Mohalla",
+    "tagline": "The Mafia party game for 5 to 16 players",
+    "description": "Play alone with bots, online with live voice, or in one room with the app as the narrator.",
+    "genre": "Party game",
+    "platforms": "Phone, tablet and laptop",
+    "play": [
+      { "label": "Play", "url": "https://midnight-mohalla.vercel.app/" }
+    ],
+    "source": null,
+    "accent": "#7d6bd6"
   }
 ]
