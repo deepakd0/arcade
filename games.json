@@ -14,7 +14,7 @@
   },
   {
     "name": "Rotor Storm",
-    "tagline": "Helicopter action arcade game",
+    "tagline": "The classic 2D helicopter arcade game",
     "description": "Fly, gun, rocket and winch through story missions across a desert warzone, then hold out in endless Last Stand.",
     "genre": "Arcade action",
     "platforms": "Keyboard and mouse, touch, gamepad",
@@ -47,6 +47,18 @@
     ],
     "source": null,
     "accent": "#f4c542"
+  },
+  {
+    "name": "Ghat Riders",
+    "tagline": "The classic 2D version of the mountain bike race",
+    "description": "The same six tracks, bikes and fights as the 3D game, drawn in the classic 2D style.",
+    "genre": "Arcade racing",
+    "platforms": "Phone and tablet (touch), keyboard",
+    "play": [
+      { "label": "Play", "url": "https://ghat-riders-3d.vercel.app/classic/" }
+    ],
+    "source": null,
+    "accent": "#5fae6b"
   },
   {
     "name": "Mirchi Six",

@@ -7,9 +7,10 @@ Browser games by deepakd0. Free to play, no sign-up.
 | Game | What it is | Play | Source |
 |---|---|---|---|
 | **Brick Box 12-in-1** | A 1990s-style LCD brick-game handheld with 12 games | [Play on laptop](https://deepakd0.github.io/brick-box/laptop.html) · [Play on phone](https://deepakd0.github.io/brick-box/phone.html) | [GitHub](https://github.com/deepakd0/brick-box) |
-| **Rotor Storm** | Helicopter action arcade game | [Play](https://snowy-leaf-322.higgsfield.gg/) | Private |
+| **Rotor Storm** | The classic 2D helicopter arcade game | [Play](https://snowy-leaf-322.higgsfield.gg/) | Private |
 | **Rotor Storm 3D** | Fly an attack helicopter in 3D | [Play](https://rotor-storm-3d.vercel.app/) | Private |
 | **Ghat Riders 3D** | Motorbike racing and fighting on Indian mountain roads | [Play](https://ghat-riders-3d.vercel.app/) | Private |
+| **Ghat Riders** | The classic 2D version of the mountain bike race | [Play](https://ghat-riders-3d.vercel.app/classic/) | Private |
 | **Mirchi Six** | A quick card game for 2 to 10 players | [Play](https://mirchi-six.vercel.app/) | Private |
 | **Midnight Mohalla** | The Mafia party game for 5 to 16 players | [Play](https://midnight-mohalla.vercel.app/) | Private |
 
@@ -47,6 +48,15 @@ Race six tracks from the Western Ghats to the Himalaya, punch and kick rivals of
 - **Genre:** 3D racing
 - **Plays on:** Phone and tablet (touch), keyboard
 - **Play:** [Play](https://ghat-riders-3d.vercel.app/)
+- **Source:** private
+
+## Ghat Riders
+
+The same six tracks, bikes and fights as the 3D game, drawn in the classic 2D style.
+
+- **Genre:** Arcade racing
+- **Plays on:** Phone and tablet (touch), keyboard
+- **Play:** [Play](https://ghat-riders-3d.vercel.app/classic/)
 - **Source:** private
 
 ## Mirchi Six
