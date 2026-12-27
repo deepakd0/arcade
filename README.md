@@ -13,6 +13,7 @@ Browser games by deepakd0. Free to play, no sign-up.
 | **Ghat Riders** | The classic 2D version of the mountain bike race | [Play](https://ghat-riders-3d.vercel.app/classic/) | Private |
 | **Mirchi Six** | A quick card game for 2 to 10 players | [Play](https://mirchi-six.vercel.app/) | Private |
 | **Midnight Mohalla** | The Mafia party game for 5 to 16 players | [Play](https://midnight-mohalla.vercel.app/) | Private |
+| **When the Music Stops** | A 3D mystery-horror adventure in a village at night | [Play](https://when-the-music-stops.vercel.app/) | Private |
 
 ## Brick Box 12-in-1
 
@@ -75,6 +76,15 @@ Play alone with bots, online with live voice, or in one room with the app as the
 - **Genre:** Party game
 - **Plays on:** Phone, tablet and laptop
 - **Play:** [Play](https://midnight-mohalla.vercel.app/)
+- **Source:** private
+
+## When the Music Stops
+
+Follow the story through 56 parts with checkpoints: a spooky night adventure, the search for the Moon, and a bright daylight season without monsters. Some of your choices change later parts.
+
+- **Genre:** Mystery horror adventure
+- **Plays on:** Laptop (keyboard and mouse), phone (touch)
+- **Play:** [Play](https://when-the-music-stops.vercel.app/)
 - **Source:** private
 
 

@@ -83,5 +83,17 @@
     ],
     "source": null,
     "accent": "#7d6bd6"
+  },
+  {
+    "name": "When the Music Stops",
+    "tagline": "A 3D mystery-horror adventure in a village at night",
+    "description": "Follow the story through 56 parts with checkpoints: a spooky night adventure, the search for the Moon, and a bright daylight season without monsters. Some of your choices change later parts.",
+    "genre": "Mystery horror adventure",
+    "platforms": "Laptop (keyboard and mouse), phone (touch)",
+    "play": [
+      { "label": "Play", "url": "https://when-the-music-stops.vercel.app/" }
+    ],
+    "source": null,
+    "accent": "#4fa3a5"
   }
 ]
